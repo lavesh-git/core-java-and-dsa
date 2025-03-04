@@ -15,6 +15,9 @@ class hello{
 		System.out.println("Hello Lavesh!");
 		// println will print a new line too 
 		System.out.print("Hello newine!");
+
+		/* printing the args*/
+		System.out.println(args);
 	}
 
 
