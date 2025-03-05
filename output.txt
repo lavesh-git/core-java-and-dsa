@@ -1,4 +1,2 @@
-Maths : 90
-English : 70
-Science : 80
-History : 60
+null
+Geo marks not present
