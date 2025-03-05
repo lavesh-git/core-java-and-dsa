@@ -1,8 +1,4 @@
-1
-a
-2
-b
-3
-c
-4
-d
+Maths : 90
+English : 70
+Science : 80
+History : 60
