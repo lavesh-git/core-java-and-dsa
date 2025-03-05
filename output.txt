@@ -1,3 +1,8 @@
-You entered: 67
-Hello Lavesh!
-Hello newine![Ljava.lang.String;@7291c18f
+1
+a
+2
+b
+3
+c
+4
+d
