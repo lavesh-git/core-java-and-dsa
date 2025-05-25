@@ -13,7 +13,7 @@ public class set {
 		set.add("B");
 		set.add("C");
 		set.add("D");
-		set.add("E");
+		set.add("Update!");
 
 		for(String s: set) {
 			System.out.println(s);
