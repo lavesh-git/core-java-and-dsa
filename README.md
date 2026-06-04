@@ -1,1 +1,3 @@
-test
+- Write code for each topic in their respective packaged folders.
+- To run the code, use input.txt for giving inputs and output.txt for getting outputs
+- Use command `java run <file_path>` to run your file.
